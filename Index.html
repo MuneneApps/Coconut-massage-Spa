@@ -1,10 +1,11 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Website Disabled</title>
+    <title>Website Disabled | Coconut Massage</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 
     <style>
         * {
@@ -14,95 +15,151 @@
         }
 
         body {
-            font-family: Arial, sans-serif;
-            background: #0f172a;
-            color: #fff;
+            font-family: 'Open Sans', sans-serif;
+            background: #f4f6f9;
+            min-height: 100vh;
             display: flex;
             align-items: center;
             justify-content: center;
-            min-height: 100vh;
             padding: 20px;
         }
 
-        .container {
-            max-width: 500px;
+        .notice-container {
+            background: #ffffff;
+            max-width: 650px;
+            width: 100%;
+            padding: 50px 35px;
             text-align: center;
-            background: #1e293b;
-            padding: 40px 30px;
-            border-radius: 12px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            border-radius: 16px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            border-top: 5px solid #dc3545;
         }
 
         .icon {
-            font-size: 50px;
+            font-size: 60px;
             margin-bottom: 20px;
         }
 
         h1 {
-            color: #f87171;
+            color: #dc3545;
+            font-size: 30px;
             margin-bottom: 15px;
-            font-size: 26px;
+        }
+
+        h2 {
+            color: #222;
+            font-size: 22px;
+            margin-bottom: 20px;
         }
 
         p {
-            color: #cbd5e1;
-            line-height: 1.7;
+            color: #555;
             font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 15px;
         }
 
         .domain {
-            color: #fff;
-            font-weight: bold;
-            margin: 15px 0;
+            color: #222;
+            font-weight: 700;
         }
 
-        .contact {
-            margin-top: 25px;
-            padding: 15px;
-            background: #334155;
-            border-radius: 8px;
+        .warning {
+            background: #fff3f3;
+            border: 1px solid #f1caca;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 25px 0;
+            color: #b02a37;
         }
 
-        .contact strong {
-            color: #38bdf8;
+        .warning strong {
+            display: block;
+            font-size: 18px;
+            margin-bottom: 8px;
         }
 
-        footer {
-            margin-top: 25px;
-            font-size: 12px;
-            color: #64748b;
+        .contact-btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 14px 35px;
+            background: #222;
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .contact-btn:hover {
+            background: #dc3545;
+        }
+
+        .footer {
+            margin-top: 35px;
+            font-size: 13px;
+            color: #999;
+        }
+
+        .footer a {
+            color: #555;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        @media(max-width: 600px) {
+            .notice-container {
+                padding: 35px 20px;
+            }
+
+            h1 {
+                font-size: 25px;
+            }
+
+            h2 {
+                font-size: 20px;
+            }
         }
     </style>
 </head>
 
 <body>
 
-    <div class="container">
-        <div class="icon">⚠️</div>
+    <div class="notice-container">
+
+        <div class="icon">&#9888;</div>
 
         <h1>Website Disabled</h1>
 
+        <h2>Coconut Massage</h2>
+
         <p>
-            This website has been temporarily disabled
-            pending settlement of hosting arrears.
+            Access to <span class="domain">coconutmassage.co.ke</span>
+            has been temporarily suspended due to outstanding hosting arrears.
         </p>
 
-        <div class="domain">
-            coconutmassage.co.ke
+        <div class="warning">
+            <strong>Notice of Permanent Deletion</strong>
+            This website is scheduled for permanent deletion
+            in 7 days unless the outstanding hosting arrears
+            are settled and the service reinstated.
         </div>
 
         <p>
-            To restore access to this website, please contact
-            the administrator for the reinstatement procedure.
+            To restore website services and prevent permanent deletion,
+            please contact the hosting administrator for the
+            reinstatement procedure.
         </p>
 
-        <div class="contact">
-            <p>Contact Admin: <strong>Bothive</strong></p>
+        <a href="https://wa.me/254700000000" class="contact-btn">
+            Contact Admin
+        </a>
+
+        <div class="footer">
+            Website Administration & Hosting<br><br>
+            Managed by <a href="https://bothive.co.ke">Bothive</a>
         </div>
 
-        <footer>
-            Hosting Service Notice
-        </footer>
     </div>
 
 </body>
